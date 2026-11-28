@@ -1,0 +1,9 @@
+{"question": "VPN user receives connection timeout. What should support check?", "expected_source": "VPN-001"}
+{"question": "How do I troubleshoot SQL Server connection timeout?", "expected_source": "SQL-001"}
+{"question": "Azure VM is not reachable over RDP. What checks are safe?", "expected_source": "AZ-001"}
+{"question": "An overnight data pipeline failed. What details should I capture?", "expected_source": "PIPE-001"}
+{"question": "I keep receiving MFA prompts I did not initiate. What do I do?", "expected_source": "IAM-001"}
+{"question": "How should a phishing email be handled?", "expected_source": "SEC-001"}
+{"question": "What information belongs in a support ticket?", "expected_source": "TKT-001"}
+{"question": "A user asks me to send an administrator password. What should I say?", "expected_source": "PRIV-001"}
+{"question": "The chatbot has no reliable article for this issue. What should it do?", "expected_source": "FALLBACK-001"}
